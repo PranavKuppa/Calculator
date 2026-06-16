@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="calc">
+        <header class="top">
+            <h1>Calculator</h1>
+            <button type="button" id="theme-toggle">Dark</button>
+        </header>
+
+        <p id="result" class="result" aria-live="polite">—</p>
+
+        <div class="fields">
+            <label>
+                First number
+                <input type="number" id="num1" placeholder="0" step="any">
+            </label>
+            <label>
+                Second number
+                <input type="number" id="num2" placeholder="0" step="any">
+            </label>
+        </div>
+
+        <div class="ops" role="group" aria-label="Choose an operation">
+            <button type="button" class="op" data-op="add" title="Addition">+</button>
+            <button type="button" class="op" data-op="subtract" title="Subtraction">-</button>
+            <button type="button" class="op" data-op="multiply" title="Multiplication">x</button>
+            <button type="button" class="op" data-op="divide" title="Division">÷</button>
+        </div>
+
+        <button type="button" id="clear-all" class="clear-all">Clear</button>
+
+        <details class="history">
+            <summary>Recent calculations</summary>
+            <button type="button" id="clear-history">Clear history</button>
+            <ul id="history-list"></ul>
+        </details>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
